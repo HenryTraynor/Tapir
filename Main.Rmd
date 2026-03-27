@@ -195,12 +195,20 @@ locoh_list <- locoh_list[!sapply(locoh_list, is.null)]
 
 ```{r MCP}
 library(adehabitatHR)
-mcp_95 <- mcp(
-  tapir_sp[, "animals_id"],
+mcp_95_highland <- mcp(
+  highland_sp[, "animals_id"],
   percent = 95
 )
-mcp_50 <- mcp(
-  tapir_sp[, "animals_id"],
+mcp_50_highland <- mcp(
+  highland_sp[, "animals_id"],
+  percent = 50
+)
+mcp_95_tmbc <- mcp(
+  tmbc_sp[, "animals_id"],
+  percent = 95
+)
+mcp_50_tmbc <- mcp(
+  tmbc_sp[, "animals_id"],
   percent = 50
 )
 ```
